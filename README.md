@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Prince Kumar 👋
 
-<!--
-**Prince-r6710/Prince-r6710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior AI Backend Engineer | GenAI | LLM Systems | RAG | Agentic Workflows
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 4+ years of experience building production-grade AI systems
+- Specialized in Generative AI, multi-agent systems, and scalable backend architectures
+- Strong experience with FastAPI, AWS, vector databases, and distributed systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I Work On
+- Retrieval-Augmented Generation (RAG)
+- Multi-agent systems using LangGraph
+- LLM-powered backend services
+- Scalable AI infrastructure
+
+## 🔧 Tech Stack
+- Python, FastAPI
+- LangChain, LangGraph
+- Pinecone / FAISS / Elasticsearch
+- AWS, Docker
+
+## 📌 Featured Projects
+
+### 🔹 CVE Intelligence Agent System
+Multi-agent system for cybersecurity analysis using LLMs and RAG  
+👉 https://github.com/Prince-r6710/cve-intelligence-agent-system
+
+### 🔹 RAG Support Chatbot
+End-to-end document QA system with vector search and LLMs  
+👉 https://github.com/Prince-r6710/rag-support-chatbot-system
+
+## 🎯 Interests
+Building scalable AI systems that solve real-world problems.
